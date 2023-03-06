@@ -16,11 +16,10 @@ This app allows you to:
 * Enter your weight in your chosen unit system
 * Calculate your BMI and display it and which BMI category you fit into
 
-## Design
-### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
-### UML Class Diagram
-*The student should add a full class diagram here*
+## UML Design
+### Activity Diagram
+![Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/UML_Design.png)
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
