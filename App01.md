@@ -14,21 +14,21 @@ This app allows you to:
 ### Activity Diagram
 ![Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
 
-## Required Screen Shots
-### Screen Shot 1 
-One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
-
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
-### Screen Shot 2 
-Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
-### Screen Shot 3
-Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+## Testing Screen Shots
+### App Start
+![App Start](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Initial.png)
+### After From unit
+![After From unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/After_From.png)
+### After To Unit
+![After To Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/After_To.png)
+### Miles To Metres
+![Miles To Metres](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Miles_To_Metres.png)
+### Miles To Feet
+![Miles To Feet](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Miles_To_Feet.png)
+### Metres To Miles
+![Metres To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Metres_To_Miles.png)
+### Metres To Feet
+![Metres To Feet](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Metres_To_Feet.png)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
