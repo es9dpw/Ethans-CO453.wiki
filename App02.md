@@ -51,11 +51,19 @@ This app allows you to:
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
-### Black Box Testing
+### Black Box Testing Metric
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23076923076923 | ok |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.836686390532545 | ok |
+| 03 | Normal min | height = 1.625, weight = 50 | BMI = 18 | 18.93491124260355 | ok |
+| 04 | Normal max | height = 1.625, weight = 65.9 | BMI = 24 | 24.95621301775148 | ok |
+| 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25.827218934911244 | ok |
+| 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29.27337278106509 | ok |
+| 07 | Obese min | height = 1.524, weight = 70.5 | BMI = 30 | 30.354227375121415 | ok |
+| 08 | Obese max | height = 1.524, weight = 90.9 | BMI = 39 | 39.13757827515655 | ok |
+| 09 | Extremely Obese min | height = 1.524, weight = 93.2 | BMI = 40 | 40.127858033493844 | ok |
+| 10 | Extremely Obese max | height = 1.524, weight = 97.7 | BMI = 42 | 42.06536190850159 | ok |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
