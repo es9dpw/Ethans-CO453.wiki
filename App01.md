@@ -43,12 +43,12 @@ This app allows you to:
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2 | ok |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.68 | ok |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0000062137273664 | ok |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56169609902196 | ok |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 1.9999950930303028 | ok |
 
 ## Evaluation
 1. The app will crash if letters or symbols are entered when entering the distance
