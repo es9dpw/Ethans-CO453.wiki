@@ -39,14 +39,19 @@ This app allows you to:
 ![Overweight BMI](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Overweight_BMI.png)
 ### Obese Class I BMI
 ![Obese Class I BMI](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Obese1_BMI.png)
-### Obese Class I BMI
-![Obese Class I BMI](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Obese1_BMI.png)
+### Obese Class II BMI
+![Obese Class II BMI](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Obese2_BMI.png)
+### Obese Class III BMI
+![Obese Class III BMI](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Obese3_BMI.png)
+### Invalid Unit System Choice
+![Invalid Unit System Choice](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Invalid_Option.png)
+### Exit App
+![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Exit.png)
     
 ### BMI Chart Used
-
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 
-### Black Box **OR** Unit Tests 
+### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
