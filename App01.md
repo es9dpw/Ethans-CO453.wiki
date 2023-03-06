@@ -29,6 +29,16 @@ This app allows you to:
 ![Metres To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Metres_To_Miles.png)
 ### Metres To Feet
 ![Metres To Feet](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Metres_To_Feet.png)
+### Feet To Miles
+![Feet To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Feet_To_Miles.png)
+### Feet To Metres
+![Feet To Metres](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Feet_To_Metres.png)
+### Invalid From Unit
+![Invalid From Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_From.png)
+### Invalid To Unit
+![Invalid To Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_To.png)
+### Exit Program
+![Exit Program](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Exit.png)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
