@@ -65,8 +65,19 @@ This app allows you to:
 | 09 | Extremely Obese min | height = 1.524, weight = 93.2 | BMI = 40 | 40.127858033493844 | ok |
 | 10 | Extremely Obese max | height = 1.524, weight = 97.7 | BMI = 42 | 42.06536190850159 | ok |
 
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+### Black Box Testing Imperial
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Underweight min | height = 5'4", weight = 100 | BMI = 17 | 17.1630859375 | ok |
+| 02 | Underweight max | height = 5'4", weight = 105 | BMI = 18 | 18.021240234375 | ok |
+| 03 | Normal min | height = 5'4", weight = 110 | BMI = 18 | 18.87939453125 | ok |
+| 04 | Normal max | height = 5'4", weight = 145 | BMI = 24 | 24.886474609375 | ok |
+| 05 | Overweight min | height = 5'4", weight = 150 | BMI = 25 | 25.74462890625 | ok |
+| 06 | Overweight max | height = 5'4", weight = 170 | BMI = 29 | 29.17724609375 | ok |
+| 07 | Obese min | height = 5'0", weight = 155 | BMI = 30 | 30.268055555555556 | ok |
+| 08 | Obese max | height = 5'0", weight = 200 | BMI = 39 | 39.05555555555556 | ok |
+| 09 | Extremely Obese min | height = 5'0", weight = 205 | BMI = 40 | 40.03194444444444 | ok |
+| 10 | Extremely Obese max | height = 5'0", weight = 215 | BMI = 42 | 41.984722222222224 | ok |
 
 ## Evaluation
 1. The app will crash if letters or symbols are entered when entering the height and weight when using the metric system
