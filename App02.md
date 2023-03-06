@@ -56,7 +56,7 @@ This app allows you to:
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 | 17.23076923076923 | ok |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 | 17.836686390532545 | ok |
-| 03 | Normal min | height = 1.625, weight = 50 | BMI = 18 | 18.93491124260355 | ok |
+| 03 | Normal min | height = 1.625, weight = 50.0 | BMI = 18 | 18.93491124260355 | ok |
 | 04 | Normal max | height = 1.625, weight = 65.9 | BMI = 24 | 24.95621301775148 | ok |
 | 05 | Overweight min | height = 1.625, weight = 68.2 | BMI = 25 | 25.827218934911244 | ok |
 | 06 | Overweight max | height = 1.625, weight = 77.3 | BMI = 29 | 29.27337278106509 | ok |
