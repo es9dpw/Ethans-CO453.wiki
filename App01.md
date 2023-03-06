@@ -37,10 +37,10 @@ This app allows you to:
 ![Invalid From Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_From.png)
 ### Invalid To Unit
 ![Invalid To Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_To.png)
-### Exit Program
-![Exit Program](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Exit.png)
+### Exit App
+![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Exit.png)
 
-### Valid Black Box
+### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
@@ -49,13 +49,6 @@ This app allows you to:
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
-
-### Invalid Black Box
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 ## Evaluation
 1. The app will crash if letters or symbols are entered when entering the distance
