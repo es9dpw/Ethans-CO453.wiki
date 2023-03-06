@@ -12,10 +12,7 @@ This app allows you to:
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
-### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 
