@@ -48,9 +48,6 @@ Screen shots showing that the outstanding features are working
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The app will crash if letters or symbols are entered when entering the distance
+2. The app can only convert between three units
+3. I could improve the app by adding an option to convert to multiple different units at the same time
