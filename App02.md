@@ -20,17 +20,9 @@ This app allows you to:
 ### Activity Diagram
 ![Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/UML_Design.png)
 
-## Testing
-### Console Screen Shots
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Starting the Application
-2. Inputting values
-3. Outputting results
-4. Displaying a message to BAME groups    
-
-*Please replace this example console screen shot*    
-
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+## Testing Screen Shots
+### App Start
+![App Start](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App02/Initial.png) 
     
 ### BMI Chart Used
 
