@@ -33,14 +33,6 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
-## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
-
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
