@@ -5,9 +5,9 @@ This app allows the user to enter students and their marks to calculate their gr
 ## Features 
 This app allows you to:
 
-* Enter a students name and their grade, and calculate their grade
+* Enter a students name and their mark, and calculate their grade
 * Display of list of students with their marks and grades
-* Display the average, minimum and maximum mark of the students
+* Display the average, minimum and maximum marks of the students
 * Display a grade profile showing what percentage of students got what grades
 
 ## UML Design
