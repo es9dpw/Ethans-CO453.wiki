@@ -41,7 +41,9 @@ This app allows you to:
 ![Menu Choice 4](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_4.png)
 ### Menu Choice 2, 3 And 4 Before Entering Student Marks
 ![Menu Choice 2 Before Entering Student Marks](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Early_2.png)
+
 ![Menu Choice 3 Before Entering Student Marks](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Early_3.png)
+
 ![Menu Choice 4 Before Entering Student Marks](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Early_4.png)
 ### Exit App
 ![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_5.png)
