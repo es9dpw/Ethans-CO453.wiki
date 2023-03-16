@@ -17,26 +17,28 @@ This app allows you to:
 ## Testing Screen Shots
 ### App Start
 ![App Start](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/App_Start.png)
-### After Menu Choice 1
+### Menu Choice 1
 ![After Menu Choice 1](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_1.png)
 ### After Student Name
 ![After Student Name](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_Student.png)
 ### Grade A
 ![Grade A](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Grade_A.png)
-### Miles To Feet
-![Miles To Feet](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Miles_To_Feet.png)
-### Metres To Miles
-![Metres To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Metres_To_Miles.png)
-### Metres To Feet
-![Metres To Feet](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Metres_To_Feet.png)
-### Feet To Miles
-![Feet To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Feet_To_Miles.png)
-### Feet To Metres
-![Feet To Metres](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Feet_To_Metres.png)
-### Invalid From Unit
-![Invalid From Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Invalid_From.png)
-### Invalid To Unit
-![Invalid To Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Invalid_To.png)
+### Grade B
+![Grade B](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Grade_B.png)
+### Grade C
+![Grade C](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Grade_C.png)
+### Grade D
+![Grade D](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Grade_D.png)
+### Grade F
+![Grade F](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Grade_F.png)
+### Menu Choice 2 Before Adding A New Student
+![Menu Choice 2 Before Adding A New Student](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/Before_New_Student.png)
+### Menu Choice 2 After Adding A New Student
+![Menu Choice 2 After Adding A New Student](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_New_Student.png)
+### Menu Choice 3
+![Menu Choice 3](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_3.png)
+### Menu Choice 4
+![Menu Choice 4](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_4.png)
 ### Exit App
 ![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/After_5.png)
 
