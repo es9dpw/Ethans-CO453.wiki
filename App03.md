@@ -12,7 +12,7 @@ This app allows you to:
 
 ## UML Design
 ### Activity Diagram
-![Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
+![Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App03/UML_Design.png)
 
 ## Testing Screen Shots
 ### App Start
