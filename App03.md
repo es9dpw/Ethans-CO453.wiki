@@ -43,15 +43,23 @@ This app allows you to:
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Grade Calculator | mark = 95 | A | A | ok |
-| 02 | Grade Calculator | mark = 85 | A | A | ok |
-| 03 | Grade Calculator | mark = 75 | A | A | ok |
-| 04 | Grade Calculator | mark = 65 | B | B | ok |
-| 05 | Grade Calculator | mark = 55 | C | C | ok |
-| 06 | Grade Calculator | mark = 45 | D | D | ok |
-| 06 | Grade Calculator | mark = 45 | D | D | ok |
+| 01 | Menu | menu choice = 1 | Enter student data | Enter student data | ok |
+| 02 | Grade Calculator | mark = 95 | A | A | ok |
+| 03 | Grade Calculator | mark = 85 | A | A | ok |
+| 04 | Grade Calculator | mark = 75 | A | A | ok |
+| 05 | Grade Calculator | mark = 65 | B | B | ok |
+| 06 | Grade Calculator | mark = 55 | C | C | ok |
+| 07 | Grade Calculator | mark = 45 | D | D | ok |
+| 08 | Grade Calculator | mark = 35 | F | F | ok |
+| 09 | Grade Calculator | mark = 25 | F | F | ok |
+| 10 | Grade Calculator | mark = 15 | F | F | ok |
+| 11 | Grade Calculator | mark = 5 | F | F | ok |
+| 12 | Menu | menu choice = 2 | Display student list | Display student list | ok |
+| 13 | Menu | menu choice = 3 | Display average, minimum and maximum marks | Display average, minimum and maximum marks | ok |
+| 14 | Menu | menu choice = 4 | Display grade profile | Display grade profile | ok |
+| 15 | Menu | menu choice = 5 | Exit App | Exit App | ok |
+| 16 | Menu | menu choice = 7 | Error | Error | ok |
 
 ## Evaluation
-1. The app will crash if letters or symbols are entered when entering the distance
-2. The app can only convert between three units
-3. I could improve the app by adding an option to convert to multiple different units at the same time
+1. The app will crash if letters or symbols are entered for marks
+2. I could display the grade profile as a pie chart
