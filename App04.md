@@ -31,6 +31,7 @@ This app allows you to:
 ![Add Image Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_image.png)
 ### Remove Post
 ![Remove Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Post_remove.png)
+
 ![Remove Post Display](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_remove.png)
 ### Display Posts By User @e
 ![Display Posts By User @e](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_by_user1.png)
