@@ -31,14 +31,13 @@ This app allows you to:
 ![Add Image Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_image.png)
 ### Remove Post
 ![Remove Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Post_remove.png)
-
 ![Remove Post Display](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_remove.png)
 ### Display Posts By User @e
 ![Display Posts By User @e](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_by_user1.png)
 ### Display Posts By User @t
 ![Display Posts By User @t](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_by_user2.png)
 ### Exit App
-![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_From.png)
+![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Exit_app.png)
 
 ## Evaluation
 1. The app will crash if letters or symbols are entered when entering the post ID when deleting a post
