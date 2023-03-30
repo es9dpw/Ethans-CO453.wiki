@@ -28,9 +28,11 @@ This app allows you to:
 ### Add Message Post
 ![Add Message Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_message.png)
 ### Add Image Post
-![Add Image Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Metres_To_Miles.png)
-### Metres To Feet
-![Metres To Feet](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Metres_To_Feet.png)
+![Add Image Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_image.png)
+### Remove Post
+![Remove Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Post_remove.png)
+
+![Remove Post Display](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_remove.png)
 ### Feet To Miles
 ![Feet To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Feet_To_Miles.png)
 ### Feet To Metres
