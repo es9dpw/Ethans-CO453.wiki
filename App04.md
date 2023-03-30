@@ -33,16 +33,12 @@ This app allows you to:
 ![Remove Post](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Post_remove.png)
 
 ![Remove Post Display](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_after_remove.png)
-### Feet To Miles
-![Feet To Miles](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Feet_To_Miles.png)
-### Feet To Metres
-![Feet To Metres](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Feet_To_Metres.png)
-### Invalid From Unit
-![Invalid From Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_From.png)
-### Invalid To Unit
-![Invalid To Unit](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_To.png)
+### Display Posts By User @e
+![Display Posts By User @e](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_by_user1.png)
+### Display Posts By User @t
+![Display Posts By User @t](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Posts_by_user2.png)
 ### Exit App
-![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Exit.png)
+![Exit App](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/Invalid_From.png)
 
 ## Evaluation
 1. The app will crash if letters or symbols are entered when entering the post ID when deleting a post
