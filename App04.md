@@ -12,9 +12,9 @@ This app allows you to:
 
 ## Design
 ### UML: Activity Diagram
-![UML: Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
+![UML: Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Activity_Diagram.png)
 ### UML: Class Diagram
-![UML: Class Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
+![UML: Class Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App04/Class_Diagram.png)
 
 ## Testing Screen Shots
 ### App Start
