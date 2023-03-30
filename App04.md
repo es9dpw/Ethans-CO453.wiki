@@ -11,8 +11,8 @@ This app allows you to:
 * Display all the posts ever made by a specific user
 
 ## Design
-### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
+### UML: Activity Diagram
+![UML: Activity Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
 ### UML: Class Diagram
 ![UML: Class Diagram](https://github.com/es9dpw/Ethans-CO453/blob/master/Screenshots/App01/UML_Design.png)
 
