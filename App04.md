@@ -47,4 +47,4 @@ This app allows you to:
 2. I could improve the app by adding a like and unlike feature
 3. I could improve the app by adding a comment feature
 4. I could improve the app by creating a web version that actually allows images to be displayed
-5. On this web version I could allow users to add their own images from their files rather then using URLs
+5. On this web version I could allow users to add their own images from their files rather than using URLs
